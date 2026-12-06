@@ -1,6 +1,6 @@
 <img src="preview/snoo_1.webp" width="100%">   
 
-<img src="https://img.shields.io/badge/Snoo-7678ed?style=for-the-badge" width="40%" alt="Snoo">
+# Crypto website.
 
 Features 🧼    
 
@@ -13,9 +13,8 @@ Features 🧼
 - Cloud & Static Hosting Ready     
 
 #### Tech Stack   
-```
+
 Bun | Vite | Biome | Tailwind CSS | Vanilla JS
-```   
 
 #### Commands
 
