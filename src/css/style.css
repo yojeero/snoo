@@ -189,7 +189,7 @@
   .head-pic {
     @apply w-80 h-80 aspect-square rounded-full object-cover;
   }
-  
+
   .brands {
     @apply w-full h-20 flex flex-row flex-wrap items-center justify-center overflow-hidden gap-12 my-12;
   }
